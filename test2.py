@@ -7,7 +7,7 @@ b = int(input("请输入左上角纵坐标"))
 c = int(input("请输入右下角横坐标"))
 d = int(input("请输入右下角纵坐标"))    
 c_img = img[b:d,a:c]
-hsv_img = cv2.cvtColor(c_img,cv2.COLOR_BGR2HSV)
+hsv_img = cv2.cvtColor(c_img,cv2.COLOR_BGR2HSV) # 颜色转换为HSV模式
 a_hsv_img = hsv_img.mean(axis=(0,1))   
 color_ranges = [
           ('黑', [0, 0, 0], [180, 255, 46]),
